@@ -10,7 +10,7 @@ Ouvre https://bahm74657-dotcom.github.io/TRAP-STRACS-/ dans Chrome ou Edge. Pour
 
 Ouvre https://bahm74657-dotcom.github.io/TRAP-STRACS-/telecharger.html et clique sur le bouton. Double-clique ensuite sur `TRAPSTRACS_v10.2.1_PC.html` dans ton dossier Téléchargements. Ce fichier contient toute l'application.
 
-Empreinte SHA-256 : `18828c98e4ced10bcf9cf8f24d0de9d70700deed5f9653174734249e79cad9f2`
+Empreinte SHA-256 : `9ab20b5f75894a1bfce6b59e5abb31c411889c0d94c4fea7820566023172896f`
 
 ## Tes données
 
